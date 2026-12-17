@@ -43,6 +43,19 @@ Run the following command from the root of your CryptoSMT directory:
 python newcryptosmt-arx.py --inputfile chamBoom.yaml
 ```
 
+### Matched search comparison (Table 11)
+
+The four fixed endpoint and component-weight settings are in [cases.json](paper/matched-search/cases.json). The runner leaves both switch boundaries free. It applies the paper's (0,2) rule at the modular-addition inputs in the filtered arm and uses the same model, weights and validation procedure in the unfiltered arm. Each arm has 60 seconds per run. The reported runs used Python 3, STP 2.3.3 (one solver thread), Apple Clang and macOS on an Apple M3 Pro. The runner uses macOS `sysctl` for hardware reporting.
+
+Use the [CryptoSMT fork at the tested revision](https://github.com/yenyee912/cryptosmt/tree/003834dba92838fa4b07b687c1a9b92e081daeeb) for the supporting Python modules. From this repository's root, with `stp` and `clang++` on your path, run:
+
+```sh
+python3 -B paper/matched-search/run.py --cryptosmt /path/to/cryptosmt --suite reference --output reference-replay.json
+python3 -B paper/matched-search/run.py --cryptosmt /path/to/cryptosmt --suite cham35 --output cham35-replay.json
+```
+
+The measured [13-round SPARX and 36-round CHAM runs](paper/matched-search/reference.json) and [both 35-round CHAM runs](paper/matched-search/cham35.json) contain the per-repetition counts, best single-pair weight, time to first valid pair, and total wall time including filtering and validation. A null first-hit time with an exhausted status means that no valid pair exists under that arm's constraints.
+
 ### Experimental Verification
 
 The practical CHAM-64 component trails used in the paper can be sampled with:

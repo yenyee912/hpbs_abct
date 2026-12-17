@@ -1,0 +1,187 @@
+{
+  "budget_s": 60,
+  "solver": "STP version 2.3.3",
+  "threads": 1,
+  "chip": "Apple M3 Pro",
+  "ram_bytes": 19327352832,
+  "macOS": "15.6.1",
+  "cases": {
+    "CHAM-35-17": {
+      "input": [
+        "0080",
+        "0040",
+        "4000",
+        "2000"
+      ],
+      "output": [
+        "0100",
+        "0281",
+        "0002",
+        "0000"
+      ],
+      "split": [
+        17,
+        1,
+        17
+      ],
+      "weights": [
+        15,
+        15
+      ]
+    },
+    "CHAM-35-16": {
+      "input": [
+        "8004",
+        "4082",
+        "8200",
+        "0100"
+      ],
+      "output": [
+        "0100",
+        "0281",
+        "0002",
+        "0000"
+      ],
+      "split": [
+        16,
+        1,
+        18
+      ],
+      "weights": [
+        14,
+        16
+      ]
+    }
+  },
+  "rule": "(0,2) on normalized addition inputs, with equal beta/beta-prime bit 1. Only outer endpoints fixed. Distinct candidates project to the eight switch-boundary words. No cross-trial pooling.",
+  "trials": [
+    {
+      "cipher": "CHAM",
+      "on": true,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 2,
+      "best_weight": 60.09386100380462,
+      "first_positive_s": 3.4439948331564665,
+      "filter_s": 0.5118212080560625,
+      "model_s": 0.004196958150714636,
+      "total_s": 6.0969197081867605,
+      "initial_query_sha256": "67b8505c6a639184fb41d4ad8c8709a7157e8860d420909464d7cf1bea631eae",
+      "case": "CHAM-35-17",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": false,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 2,
+      "best_weight": 60.09386100380462,
+      "first_positive_s": 2.389648666139692,
+      "filter_s": 1.00000761449337e-06,
+      "model_s": 0.0022499579936265945,
+      "total_s": 5.044124500127509,
+      "initial_query_sha256": "010d2e6035df2b366b5f148593933482eeb94eac8d4b220de8f791c3bec9eb39",
+      "case": "CHAM-35-17",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": false,
+      "status": "exhausted",
+      "returned": 1,
+      "checked": 1,
+      "positive": 1,
+      "best_weight": 61.04580368961312,
+      "first_positive_s": 2.7146442499943078,
+      "filter_s": 1.084059476852417e-06,
+      "model_s": 0.0033320828806608915,
+      "total_s": 2.899904875084758,
+      "initial_query_sha256": "23f637ab8f43f758408e57ba2fa3ca2c2ea4dccde3f75dded53654139b078026",
+      "case": "CHAM-35-16",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": true,
+      "status": "exhausted",
+      "returned": 0,
+      "checked": 0,
+      "positive": 0,
+      "best_weight": null,
+      "first_positive_s": null,
+      "filter_s": 0.05871733301319182,
+      "model_s": 0.0021248331759124994,
+      "total_s": 0.22492587519809604,
+      "initial_query_sha256": "86575916902946b9db5fc062e332e3f12d8b89b4368d9fd690fb04a94b99bdcd",
+      "case": "CHAM-35-16",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": true,
+      "status": "exhausted",
+      "returned": 0,
+      "checked": 0,
+      "positive": 0,
+      "best_weight": null,
+      "first_positive_s": null,
+      "filter_s": 0.06136720790527761,
+      "model_s": 0.0017783751245588064,
+      "total_s": 0.25788270798511803,
+      "initial_query_sha256": "86575916902946b9db5fc062e332e3f12d8b89b4368d9fd690fb04a94b99bdcd",
+      "case": "CHAM-35-16",
+      "rep": 2
+    },
+    {
+      "cipher": "CHAM",
+      "on": false,
+      "status": "exhausted",
+      "returned": 1,
+      "checked": 1,
+      "positive": 1,
+      "best_weight": 61.04580368961312,
+      "first_positive_s": 2.6745902500115335,
+      "filter_s": 7.501803338527679e-07,
+      "model_s": 0.00177379185333848,
+      "total_s": 2.902548792073503,
+      "initial_query_sha256": "23f637ab8f43f758408e57ba2fa3ca2c2ea4dccde3f75dded53654139b078026",
+      "case": "CHAM-35-16",
+      "rep": 2
+    },
+    {
+      "cipher": "CHAM",
+      "on": false,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 2,
+      "best_weight": 60.09386100380462,
+      "first_positive_s": 2.6064427089877427,
+      "filter_s": 8.33999365568161e-07,
+      "model_s": 0.002073874929919839,
+      "total_s": 5.323950916994363,
+      "initial_query_sha256": "010d2e6035df2b366b5f148593933482eeb94eac8d4b220de8f791c3bec9eb39",
+      "case": "CHAM-35-17",
+      "rep": 2
+    },
+    {
+      "cipher": "CHAM",
+      "on": true,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 2,
+      "best_weight": 60.09386100380462,
+      "first_positive_s": 2.4547929998952895,
+      "filter_s": 0.057570124976336956,
+      "model_s": 0.001746790949255228,
+      "total_s": 5.046562874922529,
+      "initial_query_sha256": "67b8505c6a639184fb41d4ad8c8709a7157e8860d420909464d7cf1bea631eae",
+      "case": "CHAM-35-17",
+      "rep": 2
+    }
+  ]
+}

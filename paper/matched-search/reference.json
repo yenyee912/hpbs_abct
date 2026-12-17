@@ -1,0 +1,179 @@
+{
+  "budget_s": 60,
+  "solver": "STP version 2.3.3",
+  "threads": 1,
+  "chip": "Apple M3 Pro",
+  "ram_bytes": 19327352832,
+  "macOS": "15.6.1",
+  "cases": {
+    "SPARX": {
+      "input": [
+        "0000",
+        "0000",
+        "1005",
+        "02A1"
+      ],
+      "output": [
+        "8004",
+        "8C0E",
+        "8000",
+        "840A"
+      ],
+      "split": [
+        6,
+        1,
+        6
+      ],
+      "weights": [
+        15,
+        18
+      ]
+    },
+    "CHAM": {
+      "input": [
+        "8200",
+        "0100",
+        "0001",
+        "8000"
+      ],
+      "output": [
+        "0004",
+        "0502",
+        "0088",
+        "0000"
+      ],
+      "split": [
+        17,
+        1,
+        18
+      ],
+      "weights": [
+        15,
+        16
+      ]
+    }
+  },
+  "rule": "(0,2) on normalized addition inputs, with equal beta/beta-prime bit 1. Only outer endpoints fixed. Distinct candidates project to the eight switch-boundary words. No cross-trial pooling.",
+  "trials": [
+    {
+      "cipher": "SPARX",
+      "on": true,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 1,
+      "best_weight": 68.09310940439148,
+      "first_positive_s": 9.892319042002782,
+      "filter_s": 0.5009681249503046,
+      "model_s": 0.0036497919354587793,
+      "total_s": 10.399178249994293,
+      "initial_query_sha256": "dac215cce15cb2afc20f51e6927d07904e3ddb572ca763a460d2b267c25e30f5",
+      "rep": 1
+    },
+    {
+      "cipher": "SPARX",
+      "on": false,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 1,
+      "best_weight": 68.09310940439148,
+      "first_positive_s": 9.14841387514025,
+      "filter_s": 9.580980986356735e-07,
+      "model_s": 0.0020401671063154936,
+      "total_s": 9.408715708181262,
+      "initial_query_sha256": "28695487840f95bb4daf977b8502939a279d104b8ff77d54d5d8feadd08353c8",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": false,
+      "status": "exhausted",
+      "returned": 1,
+      "checked": 1,
+      "positive": 1,
+      "best_weight": 62.28575448233388,
+      "first_positive_s": 2.4349138329271227,
+      "filter_s": 9.578652679920197e-07,
+      "model_s": 0.0022150001022964716,
+      "total_s": 2.6862781660165638,
+      "initial_query_sha256": "0b85955d7e512eaee52b318a954ba8772bba6dc4b494705671bb6ec76b2e265d",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": true,
+      "status": "exhausted",
+      "returned": 0,
+      "checked": 0,
+      "positive": 0,
+      "best_weight": null,
+      "first_positive_s": null,
+      "filter_s": 0.058727625058963895,
+      "model_s": 0.002010083058848977,
+      "total_s": 0.2224345412105322,
+      "initial_query_sha256": "ad7d03b0037a5eb543e40d031d51a1cf3c12b7655c97cc13519948f9ad2f8283",
+      "rep": 1
+    },
+    {
+      "cipher": "CHAM",
+      "on": true,
+      "status": "exhausted",
+      "returned": 0,
+      "checked": 0,
+      "positive": 0,
+      "best_weight": null,
+      "first_positive_s": null,
+      "filter_s": 0.05467462493106723,
+      "model_s": 0.001686125062406063,
+      "total_s": 0.21533708297647536,
+      "initial_query_sha256": "ad7d03b0037a5eb543e40d031d51a1cf3c12b7655c97cc13519948f9ad2f8283",
+      "rep": 2
+    },
+    {
+      "cipher": "CHAM",
+      "on": false,
+      "status": "exhausted",
+      "returned": 1,
+      "checked": 1,
+      "positive": 1,
+      "best_weight": 62.28575448233388,
+      "first_positive_s": 2.356971208937466,
+      "filter_s": 8.749775588512421e-07,
+      "model_s": 0.0016799999866634607,
+      "total_s": 2.5996507499367,
+      "initial_query_sha256": "0b85955d7e512eaee52b318a954ba8772bba6dc4b494705671bb6ec76b2e265d",
+      "rep": 2
+    },
+    {
+      "cipher": "SPARX",
+      "on": false,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 1,
+      "best_weight": 68.09310940439148,
+      "first_positive_s": 9.098292625043541,
+      "filter_s": 9.168870747089386e-07,
+      "model_s": 0.0022594581823796034,
+      "total_s": 9.376542541896924,
+      "initial_query_sha256": "28695487840f95bb4daf977b8502939a279d104b8ff77d54d5d8feadd08353c8",
+      "rep": 2
+    },
+    {
+      "cipher": "SPARX",
+      "on": true,
+      "status": "exhausted",
+      "returned": 2,
+      "checked": 2,
+      "positive": 1,
+      "best_weight": 68.09310940439148,
+      "first_positive_s": 9.094893707893789,
+      "filter_s": 0.05581858288496733,
+      "model_s": 0.0017406251281499863,
+      "total_s": 9.597565707983449,
+      "initial_query_sha256": "dac215cce15cb2afc20f51e6927d07904e3ddb572ca763a460d2b267c25e30f5",
+      "rep": 2
+    }
+  ]
+}
